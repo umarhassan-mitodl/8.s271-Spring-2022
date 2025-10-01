@@ -1,0 +1,61 @@
+{
+  "term": "Spring",
+  "year": "2022",
+  "level": [
+    "Undergraduate"
+  ],
+  "topics": [
+    [
+      "Energy",
+      "Nuclear"
+    ],
+    [
+      "Humanities",
+      "History",
+      "History of Science and Technology"
+    ],
+    [
+      "Science",
+      "Physics",
+      "Atomic, Molecular, Optical Physics"
+    ],
+    [
+      "Social Science",
+      "Public Administration",
+      "Military Studies"
+    ],
+    [
+      "Social Science",
+      "Public Administration",
+      "Public Policy"
+    ]
+  ],
+  "legacy_uid": "",
+  "instructors": {
+    "content": [
+      "e644ca69-12cf-42db-a499-5e3970aed2b7"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "5804d9e0-a3af-4af3-9ec9-517b3fcb0af9",
+    "website": "nuclear-weapons-history-and-future-prospects"
+  },
+  "course_title": "Nuclear Weapons \u2013 History and Future Prospects",
+  "hide_download": true,
+  "course_description": "This course was designed to educate students about how nuclear weapons came into being, the physics of these weapons, how they are structured, how they have evolved over the past several decades, efforts to control them and limit the threats that they represent, and what the possibilities for the future are. Many people in our country and other countries are not aware of what an existential threat nuclear weapons represent, and this lack of awareness is an important part of the overall threat.\u00a0\n\nThe course was taught by an MIT Iterdisciplinary team coordinated by Robert P. Redwine, Professor of Physics Emeritus. \u00a0The full list of instructors is listed on the course page.",
+  "department_numbers": [
+    "8"
+  ],
+  "extra_course_numbers": "",
+  "primary_course_number": "8.S271",
+  "course_image_thumbnail": {
+    "content": "96c2716e-3d7a-461c-a71f-75ee529f0f1a",
+    "website": "nuclear-weapons-history-and-future-prospects"
+  },
+  "hide_download_original": true,
+  "learning_resource_types": [],
+  "site_uid": "af76a0af-7f91-4298-9465-5536091cc669",
+  "site_short_id": "8.s271-Spring-2022",
+  "site_url_path": "courses/8-s271-nuclear-weapons-history-and-future-prospects-spring-2022"
+}
